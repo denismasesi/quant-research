@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="492" viewBox="0 0 1100 492" role="img" aria-labelledby="title desc">
+<title id="title">One monthly Sharpe, three annual values</title><desc id="desc">Multipliers for sums of one to twelve monthly excess returns. The two correlated models agree for two months, then diverge.</desc>
+<rect width="1100" height="492" fill="#0c2133" rx="16"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="46.00" y="46.00" font-size="16" fill="#53e2c5" font-weight="700" text-anchor="start" letter-spacing="2">01    /    RETURN PERSISTENCE</text>
+<text x="46.00" y="91.00" font-size="36" fill="#f6fafb" font-weight="700" text-anchor="start" letter-spacing="0">One monthly Sharpe, three annual values</text>
+<text x="46.00" y="126.00" font-size="21" fill="#b3c7d4" font-weight="400" text-anchor="start" letter-spacing="0">MA(1) and AR(1) both have a correlation of 0.40 between adjacent months.</text>
+<polyline points="93.00,399.00 819.00,399.00" fill="none" stroke="#2b4153" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="73.00" y="405.00" font-size="17" fill="#b3c7d4" font-weight="400" text-anchor="end" letter-spacing="0">1.0×</text>
+<polyline points="93.00,352.00 819.00,352.00" fill="none" stroke="#2b4153" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="73.00" y="358.00" font-size="17" fill="#b3c7d4" font-weight="400" text-anchor="end" letter-spacing="0">1.5×</text>
+<polyline points="93.00,305.00 819.00,305.00" fill="none" stroke="#2b4153" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="73.00" y="311.00" font-size="17" fill="#b3c7d4" font-weight="400" text-anchor="end" letter-spacing="0">2.0×</text>
+<polyline points="93.00,258.00 819.00,258.00" fill="none" stroke="#2b4153" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="73.00" y="264.00" font-size="17" fill="#b3c7d4" font-weight="400" text-anchor="end" letter-spacing="0">2.5×</text>
+<polyline points="93.00,211.00 819.00,211.00" fill="none" stroke="#2b4153" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="73.00" y="217.00" font-size="17" fill="#b3c7d4" font-weight="400" text-anchor="end" letter-spacing="0">3.0×</text>
+<polyline points="93.00,164.00 819.00,164.00" fill="none" stroke="#2b4153" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="73.00" y="170.00" font-size="17" fill="#b3c7d4" font-weight="400" text-anchor="end" letter-spacing="0">3.5×</text>
+<text x="93.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<text x="159.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">2</text>
+<text x="225.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">3</text>
+<text x="291.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">4</text>
+<text x="357.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">5</text>
+<text x="423.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">6</text>
+<text x="489.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">7</text>
+<text x="555.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">8</text>
+<text x="621.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">9</text>
+<text x="687.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">10</text>
+<text x="753.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">11</text>
+<text x="819.00" y="433.00" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">12</text>
+<text x="456.00" y="470.00" font-size="19" fill="#b3c7d4" font-weight="400" text-anchor="middle" letter-spacing="0">Months aggregated</text>
+<polyline points="93.00,399.00 159.00,360.06 225.00,330.19 291.00,305.00 357.00,282.81 423.00,262.75 489.00,244.30 555.00,227.13 621.00,211.00 687.00,195.75 753.00,181.24 819.00,167.37" fill="none" stroke="#f6fafb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8"/>
+<circle cx="819.00" cy="167.37" r="6" fill="#f6fafb" stroke="#0c2133" stroke-width="2.2"/>
+<text x="841.00" y="174.37" font-size="19" fill="#f6fafb" font-weight="700" text-anchor="start" letter-spacing="0">Uncorrelated</text>
+<text x="1056.00" y="174.37" font-size="24" fill="#f6fafb" font-weight="700" text-anchor="end" letter-spacing="0">3.46×</text>
+<polyline points="93.00,399.00 159.00,380.65 225.00,361.52 291.00,344.37 357.00,328.87 423.00,314.65 489.00,301.45 555.00,289.09 621.00,277.42 687.00,266.35 753.00,255.78 819.00,245.67" fill="none" stroke="#53e2c5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="225.00" cy="361.52" r="4.5" fill="#53e2c5" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="291.00" cy="344.37" r="4.5" fill="#53e2c5" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="357.00" cy="328.87" r="4.5" fill="#53e2c5" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="423.00" cy="314.65" r="4.5" fill="#53e2c5" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="489.00" cy="301.45" r="4.5" fill="#53e2c5" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="555.00" cy="289.09" r="4.5" fill="#53e2c5" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="621.00" cy="277.42" r="4.5" fill="#53e2c5" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="687.00" cy="266.35" r="4.5" fill="#53e2c5" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="753.00" cy="255.78" r="4.5" fill="#53e2c5" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="819.00" cy="245.67" r="6" fill="#53e2c5" stroke="#0c2133" stroke-width="2.2"/>
+<text x="841.00" y="247.67" font-size="19" fill="#53e2c5" font-weight="700" text-anchor="start" letter-spacing="0">MA(1)</text>
+<text x="1056.00" y="247.67" font-size="24" fill="#53e2c5" font-weight="700" text-anchor="end" letter-spacing="0">2.63×</text>
+<polyline points="93.00,399.00 159.00,380.65 225.00,365.86 291.00,352.56 357.00,340.25 423.00,328.72 489.00,317.86 555.00,307.57 621.00,297.77 687.00,288.42 753.00,279.45 819.00,270.83" fill="none" stroke="#ffc06c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="225.00" cy="365.86" r="4.5" fill="#ffc06c" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="291.00" cy="352.56" r="4.5" fill="#ffc06c" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="357.00" cy="340.25" r="4.5" fill="#ffc06c" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="423.00" cy="328.72" r="4.5" fill="#ffc06c" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="489.00" cy="317.86" r="4.5" fill="#ffc06c" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="555.00" cy="307.57" r="4.5" fill="#ffc06c" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="621.00" cy="297.77" r="4.5" fill="#ffc06c" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="687.00" cy="288.42" r="4.5" fill="#ffc06c" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="753.00" cy="279.45" r="4.5" fill="#ffc06c" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="819.00" cy="270.83" r="6" fill="#ffc06c" stroke="#0c2133" stroke-width="2.2"/>
+<text x="841.00" y="285.83" font-size="19" fill="#ffc06c" font-weight="700" text-anchor="start" letter-spacing="0">AR(1)</text>
+<text x="1056.00" y="285.83" font-size="24" fill="#ffc06c" font-weight="700" text-anchor="end" letter-spacing="0">2.36×</text>
+<circle cx="93.00" cy="399.00" r="5" fill="#f6fafb" stroke="#0c2133" stroke-width="2.2"/>
+<circle cx="159.00" cy="380.65" r="5" fill="#f6fafb" stroke="#0c2133" stroke-width="2.2"/>
+</g>
+</svg>
